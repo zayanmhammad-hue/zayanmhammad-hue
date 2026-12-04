@@ -1,16 +1,44 @@
-## Hi there 👋
+Hey, I'm Zayan 👋
 
-<!--
-**zayanmhammad-hue/zayanmhammad-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer | AI Enthusiast | Roblox Developer
 
-Here are some ideas to get you started:
+I'm a developer interested in building practical software, exploring artificial intelligence, and creating tools that solve real problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy experimenting with technology, developing systems, and learning through open-source projects.
+
+Interests
+
+- Artificial Intelligence and AI Agents
+- Web Development
+- Roblox Development and Game Systems
+- Developer Tools and Automation
+- Open-Source Infrastructure
+- Technical Documentation and Education
+
+Current Focus
+
+- Exploring practical applications of AI and intelligent agents.
+- Building and improving developer tools.
+- Developing Roblox game systems and experiences.
+- Learning, documenting, and contributing to open-source software.
+
+Technologies I'm Exploring
+
+- JavaScript
+- Python
+- HTML and CSS
+- Lua / Luau
+- Git and GitHub
+- AI APIs
+
+Projects
+
+Check out my public repositories for experiments, development projects, and ongoing work.
+
+My Philosophy
+
+Build useful things, keep learning, document the process, and share knowledge with the community.
+
+---
+
+Always learning. Always building.
